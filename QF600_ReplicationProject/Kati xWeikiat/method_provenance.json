@@ -1,0 +1,12 @@
+{
+  "source": "Kati_tryout/scripts/active_validation.py",
+  "source_sha256": "861b806b68bb9d7b56112043f17fa1f24272c8654e193d475648e62f6c608a93",
+  "function_sha256": {
+    "utility": "5edb216771a10b7aa43246bc05b3d0a957f1a9590795a02c96c6ee21bbd0506c",
+    "bootstrap_utility": "252a5f1ee1078e0144055fd5f6d695b9ea26f537fade4dfbb7f304e23d7c707e",
+    "select_executed": "ba6aa91604533132ca8c8b7e462774f4ef0131f704a55f76237719062be69fad",
+    "replay_candidates": "fd7cfd24297cf29222d36558ec170bc3074a398ed58a2dca6b6e33f84dd887d8"
+  },
+  "base_commit": "862053e7d952b53138e416e96a38622300d62692",
+  "imports": "Combined folder src/jkmp only; no Kati engine or Kati results"
+}

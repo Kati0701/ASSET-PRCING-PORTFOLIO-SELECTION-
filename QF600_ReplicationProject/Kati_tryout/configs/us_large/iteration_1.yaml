@@ -1,0 +1,72 @@
+base: base.yaml
+portfolio_ml:
+  add_constant: true
+  benchmark_relative: false
+paths:
+  outputs: outputs/iteration_1/us_large
+  reference_r: data/reference
+features:
+  themes:
+    accruals:
+    - seas_16_20na
+    - cowc_gr1a
+    debt_issuance:
+    - ni_ar1
+    - fnl_gr1a
+    investment:
+    - mispricing_mgmt
+    - inv_gr1a
+    - aliq_at
+    - capx_gr3
+    - sale_gr1
+    low_leverage:
+    - netdebt_me
+    - age
+    - ni_ivol
+    - bidaskhl_21d
+    low_risk:
+    - rmax5_21d
+    - betadown_252d
+    - seas_6_10na
+    - betabab_1260d
+    - rvol_21d
+    - rmax1_21d
+    momentum:
+    - ret_6_1
+    - ret_12_1
+    - resff3_6_1
+    profit_growth:
+    - sale_emp_gr1
+    - ret_12_7
+    - seas_1_1an
+    - dsale_dsga
+    - dsale_drec
+    profitability:
+    - ebit_sale
+    - ebit_bev
+    - turnover_var_126d
+    quality:
+    - at_turnover
+    - mispricing_perf
+    - sale_bev
+    - qmj_safety
+    - niq_at
+    - qmj_prof
+    seasonality:
+    - corr_1260d
+    - seas_2_5an
+    - seas_11_15an
+    - coskew_21d
+    short_term_reversal:
+    - rmax5_rvol_21d
+    - rskew_21d
+    size:
+    - market_equity
+    - dolvol_126d
+    value:
+    - ebitda_mev
+    - eqnpo_12m
+    - div12m_me
+    - fcf_me
+    - debt_me
+    - at_me

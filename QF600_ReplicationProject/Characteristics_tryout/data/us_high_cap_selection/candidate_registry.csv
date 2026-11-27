@@ -1,0 +1,154 @@
+characteristic,description,direction,dtype,jkp_membership_verified,name_new,published_jkp_153,published_theme,source
+prc,Price per share in dollars,-1.0,double precision,True,Price per share,True,Size,WRDS contrib.global_factor source column description
+market_equity,Market equity (characteristic),-1.0,double precision,True,Market Equity,True,Size,WRDS contrib.global_factor source column description
+div12m_me,Dividend yield,1.0,double precision,True,Dividend yield,True,Value,WRDS contrib.global_factor source column description
+eqnpo_12m,Equity net payout,1.0,double precision,True,Equity net payout,True,Value,WRDS contrib.global_factor source column description
+chcsho_12m,Net stock issues,-1.0,double precision,True,Net stock issues,True,Value,WRDS contrib.global_factor source column description
+ret_1_0,Short-term reversal,-1.0,double precision,True,Short-term reversal,True,Short-Term Reversal,WRDS contrib.global_factor source column description
+ret_3_1,Price momentum t-3 to t-1,1.0,double precision,True,Price momentum t-3 to t-1,True,Momentum,WRDS contrib.global_factor source column description
+ret_6_1,Price momentum t-6 to t-1,1.0,double precision,True,Price momentum t-6 to t-1,True,Momentum,WRDS contrib.global_factor source column description
+ret_9_1,Price momentum t-9 to t-1,1.0,double precision,True,Price momentum t-9 to t-1,True,Momentum,WRDS contrib.global_factor source column description
+ret_12_1,Price momentum t-12 to t-1,1.0,double precision,True,Price momentum t-12 to t-1,True,Momentum,WRDS contrib.global_factor source column description
+ret_12_7,Price momentum t-12 to t-7,1.0,double precision,True,Price momentum t-12 to t-7,True,Profit Growth,WRDS contrib.global_factor source column description
+ret_60_12,Long-term reversal,-1.0,double precision,True,Long-term reversal,True,Investment,WRDS contrib.global_factor source column description
+seas_1_1an,"Year 1-lagged return, annual",1.0,double precision,True,"Year 1-lagged return, annual",True,Profit Growth,WRDS contrib.global_factor source column description
+seas_1_1na,"Year 1-lagged return, nonannual",1.0,double precision,True,"Year 1-lagged return, nonannual",True,Momentum,WRDS contrib.global_factor source column description
+seas_2_5an,"Years 2-5 lagged returns, annual",1.0,double precision,True,"Years 2-5 lagged returns, annual",True,Seasonality,WRDS contrib.global_factor source column description
+seas_2_5na,"Years 2-5 lagged returns, nonannual",-1.0,double precision,True,"Years 2-5 lagged returns, nonannual",True,Investment,WRDS contrib.global_factor source column description
+seas_6_10an,"Years 6-10 lagged returns, annual",1.0,double precision,True,"Years 6-10 lagged returns, annual",True,Seasonality,WRDS contrib.global_factor source column description
+seas_6_10na,"Years 6-10 lagged returns, nonannual",-1.0,double precision,True,"Years 6-10 lagged returns, nonannual",True,Low Risk,WRDS contrib.global_factor source column description
+seas_11_15an,"Years 11-15 lagged returns, annual",1.0,double precision,True,"Years 11-15 lagged returns, annual",True,Seasonality,WRDS contrib.global_factor source column description
+seas_11_15na,"Years 11-15 lagged returns, nonannual",-1.0,double precision,True,"Years 11-15 lagged returns, nonannual",True,Seasonality,WRDS contrib.global_factor source column description
+seas_16_20an,"Years 16-20 lagged returns, annual",1.0,double precision,True,"Years 16-20 lagged returns, annual",True,Seasonality,WRDS contrib.global_factor source column description
+seas_16_20na,"Years 16-20 lagged returns, nonannual",-1.0,double precision,True,"Years 16-20 lagged returns, nonannual",True,Accruals,WRDS contrib.global_factor source column description
+at_gr1,Asset Growth,-1.0,double precision,True,Asset Growth,True,Investment,WRDS contrib.global_factor source column description
+sale_gr1,Sales Growth (1 year),-1.0,double precision,True,Sales Growth (1 year),True,Investment,WRDS contrib.global_factor source column description
+debt_gr3,Growth in book debt (3 years),-1.0,double precision,True,Growth in book debt (3 years),True,Debt Issuance,WRDS contrib.global_factor source column description
+sale_gr3,Sales Growth (3 years),-1.0,double precision,True,Sales Growth (3 years),True,Investment,WRDS contrib.global_factor source column description
+inv_gr1a,Inventory change,-1.0,double precision,True,Inventory change,True,Investment,WRDS contrib.global_factor source column description
+lti_gr1a,Change in long-term investments,-1.0,double precision,True,Change in long-term investments,True,Seasonality,WRDS contrib.global_factor source column description
+coa_gr1a,Change in current operating assets,-1.0,double precision,True,Change in current operating assets,True,Investment,WRDS contrib.global_factor source column description
+col_gr1a,Change in current operating liabilities,-1.0,double precision,True,Change in current operating liabilities,True,Investment,WRDS contrib.global_factor source column description
+cowc_gr1a,Change in current operating working capital,-1.0,double precision,True,Change in current operating working capital,True,Accruals,WRDS contrib.global_factor source column description
+ncoa_gr1a,Change in noncurrent operating assets,-1.0,double precision,True,Change in noncurrent operating assets,True,Investment,WRDS contrib.global_factor source column description
+ncol_gr1a,Change in noncurrent operating liabilities,-1.0,double precision,True,Change in noncurrent operating liabilities,True,Debt Issuance,WRDS contrib.global_factor source column description
+nncoa_gr1a,Change in net noncurrent operating assets,-1.0,double precision,True,Change in net noncurrent operating assets,True,Investment,WRDS contrib.global_factor source column description
+noa_gr1a,Change in net operating assets,-1.0,double precision,True,Change in net operating assets,True,Investment,WRDS contrib.global_factor source column description
+fnl_gr1a,Change in financial liabilities,-1.0,double precision,True,Change in financial liabilities,True,Debt Issuance,WRDS contrib.global_factor source column description
+nfna_gr1a,Change in net financial assets,1.0,double precision,True,Change in net financial assets,True,Debt Issuance,WRDS contrib.global_factor source column description
+tax_gr1a,Tax expense surprise,1.0,double precision,True,Tax expense surprise,True,Profit Growth,WRDS contrib.global_factor source column description
+ebit_sale,Profit margin,1.0,double precision,True,Profit margin,True,Profitability,WRDS contrib.global_factor source column description
+gp_at,Gross profits-to-assets,1.0,double precision,True,Gross profits-to-assets,True,Quality,WRDS contrib.global_factor source column description
+cop_at,Cash-based operating profits-to-book assets,1.0,double precision,True,Cash-based operating profits-to-book assets,True,Quality,WRDS contrib.global_factor source column description
+ope_be,Operating profits-to-book equity,1.0,double precision,True,Operating profits-to-book equity,True,Profitability,WRDS contrib.global_factor source column description
+ni_be,Return on equity,1.0,double precision,True,Return on equity,True,Profitability,WRDS contrib.global_factor source column description
+ebit_bev,Return on net operating assets,1.0,double precision,True,Return on net operating assets,True,Profitability,WRDS contrib.global_factor source column description
+netis_at,Net total issuance,-1.0,double precision,True,Net total issuance,True,Value,WRDS contrib.global_factor source column description
+eqnetis_at,Net equity issuance,-1.0,double precision,True,Net equity issuance,True,Value,WRDS contrib.global_factor source column description
+dbnetis_at,Net debt issuance,-1.0,double precision,True,Net debt issuance,True,Seasonality,WRDS contrib.global_factor source column description
+oaccruals_at,Operating accruals,-1.0,double precision,True,Operating accruals,True,Accruals,WRDS contrib.global_factor source column description
+oaccruals_ni,Percent operating accruals,-1.0,double precision,True,Percent operating accruals,True,Accruals,WRDS contrib.global_factor source column description
+taccruals_at,Total accruals,-1.0,double precision,True,Total accruals,True,Accruals,WRDS contrib.global_factor source column description
+taccruals_ni,Percent total accruals,-1.0,double precision,True,Percent total accruals,True,Accruals,WRDS contrib.global_factor source column description
+noa_at,Net operating assets,-1.0,double precision,True,Net operating assets,True,Debt Issuance,WRDS contrib.global_factor source column description
+opex_at,Operating leverage,1.0,double precision,True,Operating leverage,True,Quality,WRDS contrib.global_factor source column description
+at_turnover,Capital turnover,1.0,double precision,True,Capital turnover,True,Quality,WRDS contrib.global_factor source column description
+rd_sale,R+D-to-sales,1.0,double precision,True,R&D-to-sales,True,Low Leverage,WRDS contrib.global_factor source column description
+sale_bev,Assets turnover,1.0,double precision,True,Asset turnover,True,Quality,WRDS contrib.global_factor source column description
+be_me,Book-to-market equity,1.0,double precision,True,Book-to-market equity,True,Value,WRDS contrib.global_factor source column description
+at_me,Assets-to-market,1.0,double precision,True,Assets-to-market,True,Value,WRDS contrib.global_factor source column description
+ni_me,Earnings-to-price,1.0,double precision,True,Earnings-to-price,True,Value,WRDS contrib.global_factor source column description
+sale_me,Sales-to-market,1.0,double precision,True,Sales-to-market,True,Value,WRDS contrib.global_factor source column description
+ocf_me,Operating cash flow-to-market,1.0,double precision,True,Operating cash flow-to-market,True,Value,WRDS contrib.global_factor source column description
+fcf_me,Free cash flow-to-price,1.0,double precision,True,Free cash flow-to-price,True,Value,WRDS contrib.global_factor source column description
+rd_me,R+D-to-market,1.0,double precision,True,R&D-to-market,True,Size,WRDS contrib.global_factor source column description
+eqpo_me,Payout yield,1.0,double precision,True,Payout yield,True,Value,WRDS contrib.global_factor source column description
+eqnpo_me,Net payout yield,1.0,double precision,True,Net payout yield,True,Value,WRDS contrib.global_factor source column description
+bev_mev,Book-to-market enterprise value,1.0,double precision,True,Book-to-market enterprise value,True,Value,WRDS contrib.global_factor source column description
+ebitda_mev,Ebitda-to-market enterprise value,1.0,double precision,True,Ebitda-to-market enterprise value,True,Value,WRDS contrib.global_factor source column description
+ni_inc8q,Number of consecutive quarters with earnings increases,1.0,double precision,True,Number of consecutive quarters with earnings increases,True,Quality,WRDS contrib.global_factor source column description
+ppeinv_gr1a,Change PPE and Inventory,-1.0,double precision,True,Change PPE and Inventory,True,Investment,WRDS contrib.global_factor source column description
+lnoa_gr1a,Change in long-term net operating assets,-1.0,double precision,True,Change in long-term net operating assets,True,Investment,WRDS contrib.global_factor source column description
+capx_gr1,CAPEX growth (1 year),-1.0,double precision,True,CAPEX growth (1 year),True,Investment,WRDS contrib.global_factor source column description
+capx_gr2,CAPEX growth (2 years),-1.0,double precision,True,CAPEX growth (2 years),True,Investment,WRDS contrib.global_factor source column description
+capx_gr3,CAPEX growth (3 years),-1.0,double precision,True,CAPEX growth (3 years),True,Investment,WRDS contrib.global_factor source column description
+sti_gr1a,Change in short-term investments,1.0,double precision,True,Change in short-term investments,True,Seasonality,WRDS contrib.global_factor source column description
+niq_at,Quarterly return on assets,1.0,double precision,True,Quarterly return on assets,True,Quality,WRDS contrib.global_factor source column description
+niq_at_chg1,Change in quarterly return on assets,1.0,double precision,True,Change in quarterly return on assets,True,Profit Growth,WRDS contrib.global_factor source column description
+niq_be,Quarterly return on equity,1.0,double precision,True,Quarterly return on equity,True,Profitability,WRDS contrib.global_factor source column description
+niq_be_chg1,Change in quarterly return on equity,1.0,double precision,True,Change in quarterly return on equity,True,Profit Growth,WRDS contrib.global_factor source column description
+saleq_gr1,Sales growth (1 quarter),-1.0,double precision,True,Sales growth (1 quarter),True,Investment,WRDS contrib.global_factor source column description
+rd5_at,R&D capital-to-book assets,1.0,double precision,True,R&D capital-to-book assets,True,Low Leverage,WRDS contrib.global_factor source column description
+dsale_dinv,Change sales minus change Inventory,1.0,double precision,True,Change sales minus change Inventory,True,Profit Growth,WRDS contrib.global_factor source column description
+dsale_drec,Change sales minus change receivables,-1.0,double precision,True,Change sales minus change receivables,True,Profit Growth,WRDS contrib.global_factor source column description
+dgp_dsale,Change gross margin minus change sales,1.0,double precision,True,Change gross margin minus change sales,True,Quality,WRDS contrib.global_factor source column description
+dsale_dsga,Change sales minus change SG1,1.0,double precision,True,Change sales minus change SG&A,True,Profit Growth,WRDS contrib.global_factor source column description
+saleq_su,Standardized Revenue surprise,1.0,double precision,True,Standardized Revenue surprise,True,Profit Growth,WRDS contrib.global_factor source column description
+niq_su,Standardized earnings surprise,1.0,double precision,True,Standardized earnings surprise,True,Profit Growth,WRDS contrib.global_factor source column description
+debt_me,Debt-to-market,1.0,double precision,True,Debt-to-market,True,Value,WRDS contrib.global_factor source column description
+netdebt_me,Net debt-to-price,-1.0,double precision,True,Net debt-to-price,True,Low Leverage,WRDS contrib.global_factor source column description
+capex_abn,Abnormal corporate investment,-1.0,double precision,True,Abnormal corporate investment,True,Debt Issuance,WRDS contrib.global_factor source column description
+inv_gr1,Inventory growth,-1.0,double precision,True,Inventory growth,True,Investment,WRDS contrib.global_factor source column description
+be_gr1a,Change in common equity,-1.0,double precision,True,Change in common equity,True,Investment,WRDS contrib.global_factor source column description
+op_at,Operating profits-to-book assets,1.0,double precision,True,Operating profits-to-book assets,True,Quality,WRDS contrib.global_factor source column description
+pi_nix,Taxable income-to-book income,1.0,double precision,True,Taxable income-to-book income,True,Seasonality,WRDS contrib.global_factor source column description
+op_atl1,Operating profits-to-lagged book assets,1.0,double precision,True,Operating profits-to-lagged book assets,True,Quality,WRDS contrib.global_factor source column description
+gp_atl1,Gross profits-to-lagged assets,1.0,double precision,True,Gross profits-to-lagged assets,True,Quality,WRDS contrib.global_factor source column description
+ope_bel1,Operating profits-to-lagged book equity,1.0,double precision,True,Operating profits-to-lagged book equity,True,Profitability,WRDS contrib.global_factor source column description
+cop_atl1,Cash-based operating profits-to-lagged book assets,1.0,double precision,True,Cash-based operating profits-to-lagged book assets,True,Quality,WRDS contrib.global_factor source column description
+at_be,Book leverage,-1.0,double precision,True,Book leverage,True,Low Leverage,WRDS contrib.global_factor source column description
+ocfq_saleq_std,Cash flow volatility,-1.0,double precision,True,Cash flow volatility,True,Low Risk,WRDS contrib.global_factor source column description
+aliq_at,Liquidity of book assets,-1.0,double precision,True,Liquidity of book assets,True,Investment,WRDS contrib.global_factor source column description
+aliq_mat,Liquidity of market assets,-1.0,double precision,True,Liquidity of market assets,True,Low Leverage,WRDS contrib.global_factor source column description
+tangibility,Asset tangibility,1.0,double precision,True,Asset tangibility,True,Low Leverage,WRDS contrib.global_factor source column description
+eq_dur,Equity duration,-1.0,double precision,True,Equity duration,True,Value,WRDS contrib.global_factor source column description
+f_score,Pitroski F-score,1.0,double precision,True,Pitroski F-score,True,Profitability,WRDS contrib.global_factor source column description
+o_score,Ohlson O-score,-1.0,double precision,True,Ohlson O-score,True,Profitability,WRDS contrib.global_factor source column description
+z_score,Altman Z-score,1.0,double precision,True,Altman Z-score,True,Low Leverage,WRDS contrib.global_factor source column description
+kz_index,Kaplan-Zingales index,1.0,double precision,True,Kaplan-Zingales index,True,Seasonality,WRDS contrib.global_factor source column description
+ival_me,Intrinsic value-to-market,1.0,double precision,True,Intrinsic value-to-market,True,Value,WRDS contrib.global_factor source column description
+sale_emp_gr1,Labor force efficiency,1.0,double precision,True,Labor force efficiency,True,Profit Growth,WRDS contrib.global_factor source column description
+emp_gr1,Hiring rate,-1.0,double precision,True,Hiring rate,True,Investment,WRDS contrib.global_factor source column description
+cash_at,Cash-to-assets,1.0,double precision,True,Cash-to-assets,True,Low Leverage,WRDS contrib.global_factor source column description
+earnings_variability,Earnings variability,-1.0,double precision,True,Earnings variability,True,Low Risk,WRDS contrib.global_factor source column description
+ni_ar1,Earnings persistence,1.0,double precision,True,Earnings persistence,True,Debt Issuance,WRDS contrib.global_factor source column description
+ni_ivol,Earnings volatility,1.0,double precision,True,Earnings volatility,True,Low Leverage,WRDS contrib.global_factor source column description
+ocf_at,Operating cash flow to assets,1.0,double precision,True,Operating cash flow to assets,True,Profitability,WRDS contrib.global_factor source column description
+ocf_at_chg1,Change in operating cash flow to assets,1.0,double precision,True,Change in operating cash flow to assets,True,Profit Growth,WRDS contrib.global_factor source column description
+beta_60m,Market Beta,-1.0,double precision,True,Market Beta,True,Low Risk,WRDS contrib.global_factor source column description
+resff3_12_1,Residual momentum t-12 to t-1,1.0,double precision,True,Residual momentum t-12 to t-1,True,Momentum,WRDS contrib.global_factor source column description
+resff3_6_1,Residual momentum t-6 to t-1,1.0,double precision,True,Residual momentum t-6 to t-1,True,Momentum,WRDS contrib.global_factor source column description
+mispricing_perf,Mispricing factor: Performance,1.0,double precision,True,Mispricing factor: Performance,True,Quality,WRDS contrib.global_factor source column description
+mispricing_mgmt,Mispricing factor: Management,1.0,double precision,True,Mispricing factor: Management,True,Investment,WRDS contrib.global_factor source column description
+bidaskhl_21d,The high-low bid-ask spread,1.0,double precision,True,The high-low bid-ask spread,True,Low Leverage,WRDS contrib.global_factor source column description
+rskew_21d,Total skewness,-1.0,double precision,True,Total skewness,True,Short-Term Reversal,WRDS contrib.global_factor source column description
+zero_trades_252d,Number of zero trades with turnover as tiebreaker (12 months),1.0,double precision,True,Number of zero trades with turnover as tiebreaker (12 months),True,Low Risk,WRDS contrib.global_factor source column description
+dolvol_126d,Dollar trading volume,-1.0,double precision,True,Dollar trading volume,True,Size,WRDS contrib.global_factor source column description
+dolvol_var_126d,Coefficient of variation for dollar trading volume,-1.0,double precision,True,Coefficient of variation for dollar trading volume,True,Profitability,WRDS contrib.global_factor source column description
+corr_1260d,Market correlation,-1.0,double precision,True,Market correlation,True,Seasonality,WRDS contrib.global_factor source column description
+ivol_ff3_21d,Idiosyncratic volatility from the Fama-French 3-factor model,-1.0,double precision,True,Idiosyncratic volatility from the Fama-French 3-factor model,True,Low Risk,WRDS contrib.global_factor source column description
+iskew_ff3_21d,Idiosyncratic skewness from the Fama-French 3-factor model,-1.0,double precision,True,Idiosyncratic skewness from the Fama-French 3-factor model,True,Short-Term Reversal,WRDS contrib.global_factor source column description
+ivol_capm_21d,Idiosyncratic volatility from the CAPM (21 days),-1.0,double precision,True,Idiosyncratic volatility from the CAPM (21 days),True,Low Risk,WRDS contrib.global_factor source column description
+iskew_capm_21d,Idiosyncratic skewness from the CAPM,-1.0,double precision,True,Idiosyncratic skewness from the CAPM,True,Short-Term Reversal,WRDS contrib.global_factor source column description
+coskew_21d,Coskewness,-1.0,double precision,True,Coskewness,True,Seasonality,WRDS contrib.global_factor source column description
+betadown_252d,Downside beta,-1.0,double precision,True,Downside beta,True,Low Risk,WRDS contrib.global_factor source column description
+prc_highprc_252d,Current price to high price over last year,1.0,double precision,True,Current price to high price over last year,True,Momentum,WRDS contrib.global_factor source column description
+zero_trades_126d,Number of zero trades with turnover as tiebreaker (6 months),1.0,double precision,True,Number of zero trades with turnover as tiebreaker (6 months),True,Low Risk,WRDS contrib.global_factor source column description
+rvol_21d,Return volatility,-1.0,double precision,True,Return volatility,True,Low Risk,WRDS contrib.global_factor source column description
+ami_126d,Amihud Measure,1.0,double precision,True,Amihud Measure,True,Size,WRDS contrib.global_factor source column description
+turnover_126d,Share turnover,-1.0,double precision,True,Share turnover,True,Low Risk,WRDS contrib.global_factor source column description
+turnover_var_126d,Coefficient of variation for share turnover,-1.0,double precision,True,Coefficient of variation for share turnover,True,Profitability,WRDS contrib.global_factor source column description
+beta_dimson_21d,Dimson beta,-1.0,double precision,True,Dimson beta,True,Low Risk,WRDS contrib.global_factor source column description
+ivol_capm_252d,Idiosyncratic volatility from the CAPM (252 days),-1.0,double precision,True,Idiosyncratic volatility from the CAPM (252 days),True,Low Risk,WRDS contrib.global_factor source column description
+rmax5_21d,Highest 5 days of return,-1.0,double precision,True,Highest 5 days of return,True,Low Risk,WRDS contrib.global_factor source column description
+rmax1_21d,Maximum daily return,-1.0,double precision,True,Maximum daily return,True,Low Risk,WRDS contrib.global_factor source column description
+ivol_hxz4_21d,Idiosyncratic volatility from the q-factor model,-1.0,double precision,True,Idiosyncratic volatility from the q-factor model,True,Low Risk,WRDS contrib.global_factor source column description
+iskew_hxz4_21d,Idiosyncratic skewness from the q-factor model,-1.0,double precision,True,Idiosyncratic skewness from the q-factor model,True,Short-Term Reversal,WRDS contrib.global_factor source column description
+zero_trades_21d,Number of zero trades with turnover as tiebreaker (1 month),1.0,double precision,True,Number of zero trades with turnover as tiebreaker (1 month),True,Low Risk,WRDS contrib.global_factor source column description
+betabab_1260d,Frazzini-Pedersen market beta,-1.0,double precision,True,Frazzini-Pedersen market beta,True,Low Risk,WRDS contrib.global_factor source column description
+rmax5_rvol_21d,Highest 5 days of return scaled by volatility,-1.0,double precision,True,Highest 5 days of return scaled by volatility,True,Short-Term Reversal,WRDS contrib.global_factor source column description
+age,Firm age,-1.0,double precision,True,Firm age,True,Low Leverage,WRDS contrib.global_factor source column description
+qmj_prof,Quality minus Junk: Profitability,1.0,double precision,True,Quality minus Junk: Profitability,True,Quality,WRDS contrib.global_factor source column description
+qmj_growth,Quality minus Junk: Growth,1.0,double precision,True,Quality minus Junk: Growth,True,Quality,WRDS contrib.global_factor source column description
+qmj_safety,Quality minus Junk: Safety,1.0,double precision,True,Quality minus Junk: Safety,True,Quality,WRDS contrib.global_factor source column description
+qmj,Quality minus Junk: Composite,1.0,double precision,True,Quality minus Junk: Composite,True,Quality,WRDS contrib.global_factor source column description

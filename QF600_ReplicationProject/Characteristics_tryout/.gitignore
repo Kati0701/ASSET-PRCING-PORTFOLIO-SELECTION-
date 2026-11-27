@@ -1,0 +1,10 @@
+/data/selected50_ranked/
+/data/selected50_ranked_initial_proxy_selection/
+/outputs/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+*.log
+.env
+.env.*
+*.local.json

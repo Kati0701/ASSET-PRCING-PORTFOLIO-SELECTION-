@@ -1,0 +1,19 @@
+{
+  "base_branch": "wee-kiat-attempt",
+  "base_commit": "862053e7d952b53138e416e96a38622300d62692",
+  "stages": ["base", "4", "4.2", "4.3"],
+  "te_target": 0.01,
+  "calibration_gamma_grid": [100, 250, 50, 500, 25, 1000, 10, 2500],
+  "bootstrap_reps": 2000,
+  "bootstrap_block_months": 6,
+  "bootstrap_seed": 20261103,
+  "one_se_multiple": 1.0,
+  "p_test_reps": 10000,
+  "p_test_block_months": 6,
+  "p_test_seed": 20261102,
+  "stage_4_acceptance_threshold": 0.8,
+  "stage_4_2_and_4_3_retention_threshold": null,
+  "historical_kati_gamma_174_1_reused": false,
+  "holdout_unlocked": false,
+  "reuse_kati_performance": false
+}

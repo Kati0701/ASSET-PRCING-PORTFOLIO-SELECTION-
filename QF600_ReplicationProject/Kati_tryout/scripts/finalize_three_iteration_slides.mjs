@@ -1,0 +1,16 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {pathToFileURL} from 'node:url';
+const root=path.resolve('Kati_tryout');
+const report=path.join(root,'outputs/three_iteration_report');
+const skill='C:/Users/katiravan/.codex/plugins/cache/openai-primary-runtime/presentations/26.1026.10807/skills/presentations';
+const {finalizePresentation}=await import(pathToFileURL(path.join(skill,'container_tools/artifact_tool_utils.mjs')).href);
+const opts=JSON.parse(await fs.readFile(path.join(root,'outputs/economic_analysis_slides/.build/finalizer_options.json'),'utf8'));
+opts.workspaceDir=report;
+opts.candidatePath=path.join(report,'.build/with_workbooks.pptx');
+opts.finalPath=path.join(report,'slides/Kati_Iterations_1_2_3_Economic_Analysis.pptx');
+opts.receiptPath=path.join(report,'.build/validation.json');
+opts.materializeLiteralChartWorkbooks=false;
+await fs.mkdir(path.join(report,'slides'),{recursive:true});
+const r=await finalizePresentation(opts).catch(e=>{console.log(JSON.stringify(e.report?.results?.filter(r=>r.status!=='passed')??e.report??e.message));process.exit(1)});
+console.log(JSON.stringify({finalPath:r.finalPath,slides:r.packageIntegrity.slide_count,layout:r.presentationLayout.finding_count,firstPartyImport:r.firstPartyImport.passed}));

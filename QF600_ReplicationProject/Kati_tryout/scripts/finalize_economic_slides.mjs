@@ -1,0 +1,10 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {fileURLToPath,pathToFileURL} from 'node:url';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const skill='C:/Users/katiravan/.codex/plugins/cache/openai-primary-runtime/presentations/26.1026.10807/skills/presentations';
+const {finalizePresentation}=await import(pathToFileURL(path.join(skill,'container_tools/artifact_tool_utils.mjs')).href);
+const opts=JSON.parse(await fs.readFile(path.join(root,'outputs/economic_analysis_slides/.build/finalizer_options.json'),'utf8'));
+opts.receiptPath=path.join(root,'outputs/economic_analysis_slides/.build/validation-v2.json');
+const r=await finalizePresentation(opts);
+console.log(JSON.stringify({finalPath:r.finalPath,slides:r.packageIntegrity.slide_count,layout:r.presentationLayout.finding_count,firstPartyImport:r.firstPartyImport.passed}));
